@@ -1,0 +1,27 @@
+v0.0.33
+- Fixed: on an empty Home screen you could not reach the menu at all. Left and Back now open the menu, and the empty Home also has buttons for the Add-on Store and Settings.
+
+v0.0.32
+- Much smoother: a highlighted button no longer makes the whole screen redraw non-stop (menus, settings and every question box were busy all the time, which slowed slower boxes down).
+- No more surprise pop-up asking to install OpenSubtitles. Get it only when you want it, in Settings > Subtitles > Get the OpenSubtitles add-on: Lumen opens Kodi's own page for it, and Install there works in the background so you can keep using Kodi.
+- Getting or updating an add-on in the Add-on Store now also uses Kodi's own add-on page, so Kodi never freezes while it downloads. Update all opens Kodi's list of updates with its own Update all.
+- Faster start: Home no longer loads its rows twice, rows you do not use cost nothing, and background work waits until Kodi has settled.
+- The Add-on Store builds its list when you open it, instead of in the background a few minutes after Kodi starts.
+- Lighter screens: fewer full-screen layers to draw, lighter watched marks, and background checks that pause while a question, busy or progress box is open.
+- Kodi's add-on page is tidier: buttons that do nothing are hidden and every button fits on screen.
+- Fixed: 'Kodi subtitle settings' now opens Kodi's subtitle settings (it opened the general playback settings).
+- Fixed: closing a question box no longer moves the highlight off the '..' item when you had chosen it yourself.
+
+v0.0.31
+- Fixed: Kodi could close right after switching to Lumen. Lumen now waits until the 'Keep this skin?' question is answered and the screen has settled before it does any background work, and does nothing at all when another skin is on screen or Kodi is closing.
+- Clearer buttons in every Lumen dialog (including 'Keep this skin?'): the selected button is gold and slightly raised, all others are plain.
+- Smoother start: the Home rows open straight from the saved add-on list instead of each asking Kodi at the same moment.
+- Lumen now stops cleanly and quickly when Kodi closes.
+
+v0.0.30
+- A brand-new Lumen: new design, new engine. Home with Continue Watching and add-on groups, a dot sidebar, Favourites and collections, Watched marks and whole seasons, smart subtitles, an Add-on Store and Installer, Control Center with backup and restore, a new player with side panels, and every Kodi window restyled.
+- Updates the Lumen you already have in place: press Update, nothing else to install or switch.
+- Fixed: choosing Lumen from Home could be undone by Kodi's 'Keep this skin?' question.
+- Fixed: nothing highlighted on Home after starting or updating until a key was pressed.
+- Fixed: a Continue Watching tile for a direct stream could restart from the beginning.
+- Fixed: a rare save failure when several lists load at once.
