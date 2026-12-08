@@ -1,3 +1,14 @@
+v0.1.2
+- New Resume button on Home (plays your newest Continue Watching item) and a Search button: type words and pick from matching movies, shows and add-ons. Both are under the summary; press Up from the rows to reach them.
+
+v0.1.1
+- Home now has a full-screen top shelf: the highlighted tile's artwork, name and summary sit above the rows, which moved to the lower part of the screen like Apple TV.
+
+v0.1.0
+- New look: graphite and black with white focus, in the style of Apple TV. The amber and blue colours are gone.
+- New floating top menu (Home, Videos, Favourites, Store, Add-ons, Files, Edit Home, Settings, Power) and a clock pill. Press Up from the first row, or Back, to reach it; Down returns to your rows.
+- Focused tiles lift and brighten instead of getting a coloured outline.
+
 v0.0.33
 - Fixed: on an empty Home screen you could not reach the menu at all. Left and Back now open the menu, and the empty Home also has buttons for the Add-on Store and Settings.
 

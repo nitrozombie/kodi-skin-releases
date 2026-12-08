@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.glasshome" version="0.0.33" name="Lumen" provider-name="nitrozombie">
+<addon id="skin.glasshome" version="0.1.2" name="Lumen" provider-name="nitrozombie">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="xbmc.python" version="3.0.0"/>
